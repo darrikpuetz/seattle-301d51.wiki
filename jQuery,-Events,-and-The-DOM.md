@@ -1,5 +1,6 @@
 #Day Two Notes
 
+## past Dom material
 Border - Separates the end of one box to the next.
 Margin - Sits on the outside of the edge of the border.
 Padding - The space between the box and the content that exists within it.
@@ -28,13 +29,21 @@ $(document).ready(function() {
 
 ## Inserting Elements
 
-1. .before()
-2. .prepend()
-3. .after()
-4. .append()
-5. .attr()
-6. .removeattr()
-7. .addclass()
-8. .removeClass()
-9. .on()
+1. .before() - inserts content before element
+2. .prepend() - inserts content within the element after opening tag
+3. .after() - inserts content after element
+4. .append() - inserts content within the element before closing tag
+5. .attr() - sets a specific attribute 
+6. .removeattr() - removesa specific attribute
+7. .addclass() - adds a new value to the class attribute
+8. .removeClass() - removes a new value to the class attribute
+9. .on() - on click method
+
+## Pair Programming 
+1. Greater efficiency 
+2. Engaged Collaboration
+3. Learning from peers
+4. Social skills
+5. Job readiness
+6. Work environment readiness 
 
