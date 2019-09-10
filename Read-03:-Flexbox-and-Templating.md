@@ -1,4 +1,4 @@
-##Guide to flexbox 
+## Guide to flexbox 
 https://css-tricks.com/snippets/css/a-guide-to-flexbox/
 
 display- This defines a flex container; inline or block depending on the given value. It enables a flex context for all its direct children.
@@ -16,14 +16,14 @@ nowrap (default): all flex items will be on one line
 wrap: flex items will wrap onto multiple lines, from top to bottom.
 wrap-reverse: flex items will wrap onto multiple lines from bottom to top.
 
-##Justify
+## Justify
 
 flex-start (default): items are packed toward the start of the flex-direction.
 flex-end: items are packed toward the end of the flex-direction.
 start: items are packed toward the start of the writing-mode direction.
 end: items are packed toward the end of the writing-mode direction.
 
-#Flexbox Froggy
+## Flexbox Froggy
 
 justify-content: flex-end;
 justify-content: center;
