@@ -14,7 +14,7 @@ Install it locally: npm init -y
 
 Attached is a diagram on how node.js works for reference.
 
-![](https://codeburst.io/the-only-nodejs-introduction-youll-ever-need-d969a47ef219)
+![](https://miro.medium.com/max/2438/1*fBOm10njasRdooZsSHXkGw.png)
 
 https://codeburst.io/the-only-nodejs-introduction-youll-ever-need-d969a47ef219
 
