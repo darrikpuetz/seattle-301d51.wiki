@@ -1,10 +1,10 @@
 # Promise API
 
-## Promise.all takes an array of promises (technically can be any iterable, but usually an array) and returns a new promise.
+### Promise.all takes an array of promises (technically can be any iterable, but usually an array) and returns a new promise.
 
-## The new promise resolves when all listed promises are settled and the array of their results becomes its result.
+### The new promise resolves when all listed promises are settled and the array of their results becomes its result.
 
-## For instance, the Promise.all below settles after 3 seconds, and then its result is an array [1, 2, 3]:
+### For instance, the Promise.all below settles after 3 seconds, and then its result is an array [1, 2, 3]:
 
 `Promise.all([`
   `new Promise(resolve => setTimeout(() => resolve(1), 3000)), // 1`
